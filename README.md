@@ -88,7 +88,7 @@ I'm a passionate Python backend developer with a keen interest in building effic
 
 ## 🏆 Certifications & Achievements
 
-- 🎖️ **AWS Certified Developer** (In Progress - Expected Dec 2025)
+- 🎖️ **AWS Certified Developer** (In Progress - Expected Dec 2026)
 - 📜 **Python Institute PCAP** - Certified Associate Python Programmer
 - 🏅 **100 Days of Code Challenge** - Completed
 - ⭐ **Open Source Contributor** - 75+ contributions across various projects

@@ -4,10 +4,8 @@
 
 > Crafting robust, scalable backend solutions while mastering the art of system design
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](your-linkedin-url)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](your-portfolio-url)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](your-twitter-url)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjogregmi08/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mailsanjog.regmi@gmail.com)
 
 ---
 
@@ -135,36 +133,6 @@ I'm a passionate Python backend developer with a keen interest in building effic
 ![Profile Trophy](https://github-profile-trophy.vercel.app/?username=sanjogregmi08&theme=darkhub&no-frame=true&row=1&column=6)
 
 </div>
-
----
-
-## ✍️ Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- 🚀 [Building Scalable FastAPI Applications: Lessons from Production](blog-link)
-- 🏗️ [From Monolith to Microservices: A Python Developer's Complete Guide](blog-link)
-- 🔄 [Implementing Event-Driven Architecture with Python and RabbitMQ](blog-link)
-- 📊 [Database Optimization Techniques for High-Traffic Applications](blog-link)
-- 🐳 [Docker Best Practices for Python Applications](blog-link)
-<!-- BLOG-POST-LIST:END -->
-
-➡️ [**Read all articles on my blog**](your-blog-url)
-
----
-
-## 🌟 Open Source Contributions
-
-### 🔥 **Active Projects**
-- **[FastAPI Community](fastapi-repo)** - Documentation improvements, bug fixes
-- **[Django REST Framework](drf-repo)** - Feature contributions, code reviews  
-- **[Python Packaging](packaging-repo)** - Tool improvements and documentation
-- **[Redis-py](redis-repo)** - Performance optimizations and bug fixes
-
-### 📊 **Contribution Highlights**
-- 🎯 **75+ Pull Requests** merged across 20+ repositories
-- 🐛 **50+ Issues** resolved in popular Python libraries
-- 📚 **Documentation** improvements for 10+ open source projects
-- ⭐ **500+ Stars** earned across personal repositories
 
 ---
 
